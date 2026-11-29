@@ -1,499 +1,325 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>阿緯碎碎唸</title>
-  <icon>https://www.whatwillsay.tw/icon.png</icon>
-  <subtitle>開箱、DIY、登山與攝影</subtitle>
-  <link href="https://www.whatwillsay.tw/atom.xml" rel="self"/>
-  
-  <link href="https://www.whatwillsay.tw/"/>
-  <updated>2026-11-07T06:24:07.000Z</updated>
-  <id>https://www.whatwillsay.tw/</id>
-  
   <author>
     <name>Will 阿緯</name>
-    
   </author>
-  
   <generator uri="https://hexo.io/">Hexo</generator>
-  
+  <icon>https://www.whatwillsay.tw/icon.png</icon>
+  <id>https://www.whatwillsay.tw/</id>
+  <link href="https://www.whatwillsay.tw/" rel="alternate"/>
+  <link href="https://www.whatwillsay.tw/atom.xml" rel="self"/>
+  <rights>All rights reserved 2026, Will 阿緯</rights>
+  <subtitle>開箱、DIY、登山與攝影</subtitle>
+  <title>阿緯碎碎唸</title>
+  <updated>2026-11-07T06:24:07.000Z</updated>
   <entry>
-    <title>WAXUP 水垢去除凝膠＋Blitz 實測：洗完車還有水痕，原來不是我沒洗乾淨</title>
-    <link href="https://www.whatwillsay.tw/diylife/2026/3827164509.html"/>
-    <id>https://www.whatwillsay.tw/diylife/2026/3827164509.html</id>
-    <published>2026-11-07T06:24:07.000Z</published>
-    <updated>2026-11-07T06:24:07.000Z</updated>
-    
-    
-    <summary type="html">用一台白色 Subaru Impreza 實測 WAXUP 水垢去除凝膠與 Blitz 封體噴霧：記錄車窗與車門水垢的處理前後、用量與時間，以及半邊噴 Blitz 的沖水對照。</summary>
-    
-    
-    
+    <author>
+      <name>Will 阿緯</name>
+    </author>
     <category term="DIY生活" scheme="https://www.whatwillsay.tw/categories/diylife/"/>
-    
-    
     <category term="WAXUP" scheme="https://www.whatwillsay.tw/tags/WAXUP/"/>
-    
     <category term="水垢去除" scheme="https://www.whatwillsay.tw/tags/%E6%B0%B4%E5%9E%A2%E5%8E%BB%E9%99%A4/"/>
-    
     <category term="Blitz 封體噴霧" scheme="https://www.whatwillsay.tw/tags/Blitz-%E5%B0%81%E9%AB%94%E5%99%B4%E9%9C%A7/"/>
-    
     <category term="Subaru Impreza" scheme="https://www.whatwillsay.tw/tags/Subaru-Impreza/"/>
-    
     <category term="汽車保養" scheme="https://www.whatwillsay.tw/tags/%E6%B1%BD%E8%BB%8A%E4%BF%9D%E9%A4%8A/"/>
-    
+    <id>https://www.whatwillsay.tw/diylife/2026/3827164509.html</id>
+    <link href="https://www.whatwillsay.tw/diylife/2026/3827164509.html"/>
+    <published>2026-11-07T06:24:07.000Z</published>
+    <summary>用一台白色 Subaru Impreza 實測 WAXUP 水垢去除凝膠與 Blitz 封體噴霧：記錄車窗與車門水垢的處理前後、用量與時間，以及半邊噴 Blitz 的沖水對照。</summary>
+    <title>WAXUP 水垢去除凝膠＋Blitz 實測：洗完車還有水痕，原來不是我沒洗乾淨</title>
+    <updated>2026-11-07T06:24:07.000Z</updated>
   </entry>
-  
   <entry>
-    <title>SONY WH-1000XM6 開箱體驗：從 WH-CH700N 升級，降噪、音質與佩戴感差多少？</title>
-    <link href="https://www.whatwillsay.tw/unboxing/2026/3619478264.html"/>
-    <id>https://www.whatwillsay.tw/unboxing/2026/3619478264.html</id>
-    <published>2026-08-16T09:07:18.000Z</published>
-    <updated>2026-08-16T09:07:18.000Z</updated>
-    
-    
-    <summary type="html">SONY WH-1000XM6 午夜藍開箱，從使用多年的 WH-CH700N 升級，實際比較降噪、音質、通話、佩戴、收納與續航差異，分析是否值得換機。</summary>
-    
-    
-    
+    <author>
+      <name>Will 阿緯</name>
+    </author>
     <category term="其他開箱" scheme="https://www.whatwillsay.tw/categories/unboxing/"/>
-    
-    
     <category term="SONY" scheme="https://www.whatwillsay.tw/tags/SONY/"/>
-    
     <category term="WH-1000XM6" scheme="https://www.whatwillsay.tw/tags/WH-1000XM6/"/>
-    
     <category term="WH-CH700N" scheme="https://www.whatwillsay.tw/tags/WH-CH700N/"/>
-    
     <category term="降噪耳機" scheme="https://www.whatwillsay.tw/tags/%E9%99%8D%E5%99%AA%E8%80%B3%E6%A9%9F/"/>
-    
+    <id>https://www.whatwillsay.tw/unboxing/2026/3619478264.html</id>
+    <link href="https://www.whatwillsay.tw/unboxing/2026/3619478264.html"/>
+    <published>2026-08-16T09:07:18.000Z</published>
+    <summary>SONY WH-1000XM6 午夜藍開箱，從使用多年的 WH-CH700N 升級，實際比較降噪、音質、通話、佩戴、收納與續航差異，分析是否值得換機。</summary>
+    <title>SONY WH-1000XM6 開箱體驗：從 WH-CH700N 升級，降噪、音質與佩戴感差多少？</title>
+    <updated>2026-08-16T09:07:18.000Z</updated>
   </entry>
-  
   <entry>
-    <title>CyberPower CP650HGa 電池更換教學：跳電幾秒 Synology DS923+ 就關機</title>
-    <link href="https://www.whatwillsay.tw/diylife/2026/1209017257.html"/>
-    <id>https://www.whatwillsay.tw/diylife/2026/1209017257.html</id>
-    <published>2026-08-05T02:06:33.000Z</published>
-    <updated>2026-08-05T02:41:04.000Z</updated>
-    
-    
-    <summary type="html">CyberPower CP650HGa 遇到短短幾秒跳電時完全沒有接手，導致 Synology DS923+ 異常關機。記錄 UPS 電池規格確認、拆裝順序、充電、斷電測試及 DSM 安全模式設定。</summary>
-    
-    
-    
+    <author>
+      <name>Will 阿緯</name>
+    </author>
     <category term="DIY生活" scheme="https://www.whatwillsay.tw/categories/diylife/"/>
-    
-    
     <category term="CyberPower CP650HGa" scheme="https://www.whatwillsay.tw/tags/CyberPower-CP650HGa/"/>
-    
     <category term="UPS電池更換" scheme="https://www.whatwillsay.tw/tags/UPS%E9%9B%BB%E6%B1%A0%E6%9B%B4%E6%8F%9B/"/>
-    
     <category term="Synology DS923+" scheme="https://www.whatwillsay.tw/tags/Synology-DS923/"/>
-    
     <category term="NAS" scheme="https://www.whatwillsay.tw/tags/NAS/"/>
-    
     <category term="DIY維修" scheme="https://www.whatwillsay.tw/tags/DIY%E7%B6%AD%E4%BF%AE/"/>
-    
+    <id>https://www.whatwillsay.tw/diylife/2026/1209017257.html</id>
+    <link href="https://www.whatwillsay.tw/diylife/2026/1209017257.html"/>
+    <published>2026-08-05T02:06:33.000Z</published>
+    <summary>CyberPower CP650HGa 遇到短短幾秒跳電時完全沒有接手，導致 Synology DS923+ 異常關機。記錄 UPS 電池規格確認、拆裝順序、充電、斷電測試及 DSM 安全模式設定。</summary>
+    <title>CyberPower CP650HGa 電池更換教學：跳電幾秒 Synology DS923+ 就關機</title>
+    <updated>2026-08-05T02:41:04.000Z</updated>
   </entry>
-  
   <entry>
-    <title>【台北機車露營】受夠了工作負能量？內湖碧山露營場，單人機車露營輕鬆上手</title>
-    <link href="https://www.whatwillsay.tw/outdoor/2026/2919111698.html"/>
-    <id>https://www.whatwillsay.tw/outdoor/2026/2919111698.html</id>
-    <published>2026-04-09T02:09:42.000Z</published>
-    <updated>2026-04-09T02:09:42.000Z</updated>
-    
-    
-    <summary type="html">一台 MY150 輕檔車、一個登山背包、一頂帳篷，就能逃離高壓工作！完整記錄台北內湖碧山露營場的單人機車露營體驗，含裝備清單、營區設施懶人包，以及煎牛排配威士忌看百萬夜景的社畜逃跑指南。</summary>
-    
-    
-    
+    <author>
+      <name>Will 阿緯</name>
+    </author>
     <category term="登山健行" scheme="https://www.whatwillsay.tw/categories/outdoor/"/>
-    
-    
     <category term="1Zpresso" scheme="https://www.whatwillsay.tw/tags/1Zpresso/"/>
-    
     <category term="手搖磨豆機" scheme="https://www.whatwillsay.tw/tags/%E6%89%8B%E6%90%96%E7%A3%A8%E8%B1%86%E6%A9%9F/"/>
-    
     <category term="MY150" scheme="https://www.whatwillsay.tw/tags/MY150/"/>
-    
     <category term="SOTO" scheme="https://www.whatwillsay.tw/tags/SOTO/"/>
-    
     <category term="ST-340" scheme="https://www.whatwillsay.tw/tags/ST-340/"/>
-    
     <category term="蜘蛛爐" scheme="https://www.whatwillsay.tw/tags/%E8%9C%98%E8%9B%9B%E7%88%90/"/>
-    
     <category term="露營" scheme="https://www.whatwillsay.tw/tags/%E9%9C%B2%E7%87%9F/"/>
-    
     <category term="機車露營" scheme="https://www.whatwillsay.tw/tags/%E6%A9%9F%E8%BB%8A%E9%9C%B2%E7%87%9F/"/>
-    
     <category term="碧山露營場" scheme="https://www.whatwillsay.tw/tags/%E7%A2%A7%E5%B1%B1%E9%9C%B2%E7%87%9F%E5%A0%B4/"/>
-    
     <category term="單人露營" scheme="https://www.whatwillsay.tw/tags/%E5%96%AE%E4%BA%BA%E9%9C%B2%E7%87%9F/"/>
-    
     <category term="1Zpresso-Q-Air" scheme="https://www.whatwillsay.tw/tags/1Zpresso-Q-Air/"/>
-    
+    <id>https://www.whatwillsay.tw/outdoor/2026/2919111698.html</id>
+    <link href="https://www.whatwillsay.tw/outdoor/2026/2919111698.html"/>
+    <published>2026-04-09T02:09:42.000Z</published>
+    <summary>一台 MY150 輕檔車、一個登山背包、一頂帳篷，就能逃離高壓工作！完整記錄台北內湖碧山露營場的單人機車露營體驗，含裝備清單、營區設施懶人包，以及煎牛排配威士忌看百萬夜景的社畜逃跑指南。</summary>
+    <title>【台北機車露營】受夠了工作負能量？內湖碧山露營場，單人機車露營輕鬆上手</title>
+    <updated>2026-04-09T02:09:42.000Z</updated>
   </entry>
-  
   <entry>
-    <title>MY150 小燈更換紀錄：花小錢自己動手換 T10 LED</title>
-    <link href="https://www.whatwillsay.tw/diylife/2025/2955612346.html"/>
-    <id>https://www.whatwillsay.tw/diylife/2025/2955612346.html</id>
-    <published>2025-11-28T02:50:32.000Z</published>
-    <updated>2025-11-28T02:50:32.000Z</updated>
-    
-    
-    <summary type="html">MY150 的小燈（定位燈）燒掉一顆，看了就是不舒服，乾脆自己換成 T10 LED。只要一支十字起子，大約 10 分鐘、不到 50 元就能完成，也提醒 LED 有分正負極、別買太粗的燈泡。</summary>
-    
-    
-    
+    <author>
+      <name>Will 阿緯</name>
+    </author>
     <category term="DIY生活" scheme="https://www.whatwillsay.tw/categories/diylife/"/>
-    
-    
     <category term="MY150" scheme="https://www.whatwillsay.tw/tags/MY150/"/>
-    
     <category term="機車DIY" scheme="https://www.whatwillsay.tw/tags/%E6%A9%9F%E8%BB%8ADIY/"/>
-    
     <category term="維修紀錄" scheme="https://www.whatwillsay.tw/tags/%E7%B6%AD%E4%BF%AE%E7%B4%80%E9%8C%84/"/>
-    
+    <id>https://www.whatwillsay.tw/diylife/2025/2955612346.html</id>
+    <link href="https://www.whatwillsay.tw/diylife/2025/2955612346.html"/>
+    <published>2025-11-28T02:50:32.000Z</published>
+    <summary>MY150 的小燈（定位燈）燒掉一顆，看了就是不舒服，乾脆自己換成 T10 LED。只要一支十字起子，大約 10 分鐘、不到 50 元就能完成，也提醒 LED 有分正負極、別買太粗的燈泡。</summary>
+    <title>MY150 小燈更換紀錄：花小錢自己動手換 T10 LED</title>
+    <updated>2025-11-28T02:50:32.000Z</updated>
   </entry>
-  
   <entry>
-    <title>小米手持掛燙機開箱】實測評價：懶人救星還是智商稅？優缺點完整分析</title>
-    <link href="https://www.whatwillsay.tw/unboxing/2025/2511483928.html"/>
-    <id>https://www.whatwillsay.tw/unboxing/2025/2511483928.html</id>
-    <published>2025-11-22T17:29:48.000Z</published>
-    <updated>2025-11-22T17:29:48.000Z</updated>
-    
-    
-    <summary type="html">被同事笑襯衫太皺，一氣之下買了小米手持掛燙機。實測 26 秒預熱是不是真的、棉質襯衫燙前燙後的差別，以及約 560 g 的機身握起來的手感，用了一週後整理優缺點。</summary>
-    
-    
-    
+    <author>
+      <name>Will 阿緯</name>
+    </author>
     <category term="其他開箱" scheme="https://www.whatwillsay.tw/categories/unboxing/"/>
-    
-    
     <category term="小米手持掛燙機" scheme="https://www.whatwillsay.tw/tags/%E5%B0%8F%E7%B1%B3%E6%89%8B%E6%8C%81%E6%8E%9B%E7%87%99%E6%A9%9F/"/>
-    
     <category term="小米掛燙機評價" scheme="https://www.whatwillsay.tw/tags/%E5%B0%8F%E7%B1%B3%E6%8E%9B%E7%87%99%E6%A9%9F%E8%A9%95%E5%83%B9/"/>
-    
     <category term="掛燙機推薦" scheme="https://www.whatwillsay.tw/tags/%E6%8E%9B%E7%87%99%E6%A9%9F%E6%8E%A8%E8%96%A6/"/>
-    
+    <id>https://www.whatwillsay.tw/unboxing/2025/2511483928.html</id>
+    <link href="https://www.whatwillsay.tw/unboxing/2025/2511483928.html"/>
+    <published>2025-11-22T17:29:48.000Z</published>
+    <summary>被同事笑襯衫太皺，一氣之下買了小米手持掛燙機。實測 26 秒預熱是不是真的、棉質襯衫燙前燙後的差別，以及約 560 g 的機身握起來的手感，用了一週後整理優缺點。</summary>
+    <title>小米手持掛燙機開箱】實測評價：懶人救星還是智商稅？優缺點完整分析</title>
+    <updated>2025-11-22T17:29:48.000Z</updated>
   </entry>
-  
   <entry>
-    <title>小米電視盒子S (3代) 開箱評測：客廳影音娛樂中樞的CP值新選擇</title>
-    <link href="https://www.whatwillsay.tw/unboxing/2025/2962299880.html"/>
-    <id>https://www.whatwillsay.tw/unboxing/2025/2962299880.html</id>
-    <published>2025-10-24T15:52:20.000Z</published>
-    <updated>2025-10-24T15:52:20.000Z</updated>
-    
-    
-    <summary type="html">用了三年 Chromecast with Google TV 4K 後，拿到小米電視盒子 S（3 代）試用。比較兩者規格，分享兩週的流暢度與語音輸入體驗，也覺得記憶體只有 2 GB 有點可惜。</summary>
-    
-    
-    
+    <author>
+      <name>Will 阿緯</name>
+    </author>
     <category term="其他開箱" scheme="https://www.whatwillsay.tw/categories/unboxing/"/>
-    
-    
     <category term="小米" scheme="https://www.whatwillsay.tw/tags/%E5%B0%8F%E7%B1%B3/"/>
-    
     <category term="小米電視盒子S3" scheme="https://www.whatwillsay.tw/tags/%E5%B0%8F%E7%B1%B3%E9%9B%BB%E8%A6%96%E7%9B%92%E5%AD%90S3/"/>
-    
+    <id>https://www.whatwillsay.tw/unboxing/2025/2962299880.html</id>
+    <link href="https://www.whatwillsay.tw/unboxing/2025/2962299880.html"/>
+    <published>2025-10-24T15:52:20.000Z</published>
+    <summary>用了三年 Chromecast with Google TV 4K 後，拿到小米電視盒子 S（3 代）試用。比較兩者規格，分享兩週的流暢度與語音輸入體驗，也覺得記憶體只有 2 GB 有點可惜。</summary>
+    <title>小米電視盒子S (3代) 開箱評測：客廳影音娛樂中樞的CP值新選擇</title>
+    <updated>2025-10-24T15:52:20.000Z</updated>
   </entry>
-  
   <entry>
-    <title>自己的梅酒自己釀：超簡單自釀梅酒攻略</title>
-    <link href="https://www.whatwillsay.tw/diylife/2025/3364048234.html"/>
-    <id>https://www.whatwillsay.tw/diylife/2025/3364048234.html</id>
-    <published>2025-04-09T16:23:55.000Z</published>
-    <updated>2025-04-09T16:23:55.000Z</updated>
-    
-    
-    <summary type="html">跟著我的自釀梅酒筆記，一起用超簡單的方法,釀出連家人朋友都稱讚的好味道！內含我的獨家比例和詳細步驟。</summary>
-    
-    
-    
+    <author>
+      <name>Will 阿緯</name>
+    </author>
     <category term="DIY生活" scheme="https://www.whatwillsay.tw/categories/diylife/"/>
-    
-    
     <category term="自釀梅酒" scheme="https://www.whatwillsay.tw/tags/%E8%87%AA%E9%87%80%E6%A2%85%E9%85%92/"/>
-    
     <category term="梅酒" scheme="https://www.whatwillsay.tw/tags/%E6%A2%85%E9%85%92/"/>
-    
     <category term="梅酒比例" scheme="https://www.whatwillsay.tw/tags/%E6%A2%85%E9%85%92%E6%AF%94%E4%BE%8B/"/>
-    
     <category term="自釀梅酒基酒選擇" scheme="https://www.whatwillsay.tw/tags/%E8%87%AA%E9%87%80%E6%A2%85%E9%85%92%E5%9F%BA%E9%85%92%E9%81%B8%E6%93%87/"/>
-    
+    <id>https://www.whatwillsay.tw/diylife/2025/3364048234.html</id>
+    <link href="https://www.whatwillsay.tw/diylife/2025/3364048234.html"/>
+    <published>2025-04-09T16:23:55.000Z</published>
+    <summary>跟著我的自釀梅酒筆記，一起用超簡單的方法,釀出連家人朋友都稱讚的好味道！內含我的獨家比例和詳細步驟。</summary>
+    <title>自己的梅酒自己釀：超簡單自釀梅酒攻略</title>
+    <updated>2025-04-09T16:23:55.000Z</updated>
   </entry>
-  
   <entry>
-    <title>SHARP 55W 明悅吸頂燈開箱與安裝實測：安裝超簡單，亮度、色溫隨心調！</title>
-    <link href="https://www.whatwillsay.tw/diylife/2025/4136004490.html"/>
-    <id>https://www.whatwillsay.tw/diylife/2025/4136004490.html</id>
-    <published>2025-03-14T16:37:42.000Z</published>
-    <updated>2025-03-14T16:37:42.000Z</updated>
-    
-    
-    <summary type="html">客廳六顆燈泡的主燈只剩三顆會亮，乾脆整盞換成 SHARP 55W 明悅吸頂燈。記錄 7150 lm 的亮度感受、調光調色與安裝步驟，也提醒配線不是快速接頭，得自己纏線包電火布。</summary>
-    
-    
-    
+    <author>
+      <name>Will 阿緯</name>
+    </author>
     <category term="DIY生活" scheme="https://www.whatwillsay.tw/categories/diylife/"/>
-    
-    
     <category term="吸頂燈" scheme="https://www.whatwillsay.tw/tags/%E5%90%B8%E9%A0%82%E7%87%88/"/>
-    
     <category term="sharp" scheme="https://www.whatwillsay.tw/tags/sharp/"/>
-    
+    <id>https://www.whatwillsay.tw/diylife/2025/4136004490.html</id>
+    <link href="https://www.whatwillsay.tw/diylife/2025/4136004490.html"/>
+    <published>2025-03-14T16:37:42.000Z</published>
+    <summary>客廳六顆燈泡的主燈只剩三顆會亮，乾脆整盞換成 SHARP 55W 明悅吸頂燈。記錄 7150 lm 的亮度感受、調光調色與安裝步驟，也提醒配線不是快速接頭，得自己纏線包電火布。</summary>
+    <title>SHARP 55W 明悅吸頂燈開箱與安裝實測：安裝超簡單，亮度、色溫隨心調！</title>
+    <updated>2025-03-14T16:37:42.000Z</updated>
   </entry>
-  
   <entry>
-    <title>MY150 離合器線與空濾 DIY 更換全攻略：省錢又安心！</title>
-    <link href="https://www.whatwillsay.tw/diylife/2025/1108025061.html"/>
-    <id>https://www.whatwillsay.tw/diylife/2025/1108025061.html</id>
-    <published>2025-02-20T15:49:20.000Z</published>
-    <updated>2025-02-20T15:49:20.000Z</updated>
-    
-    
-    <summary type="html">MY150 的離合器越拉越澀，拆下來才發現鋼索只剩一點點連著。記錄離合器線與空濾的更換步驟，還有我買錯狼傳的線、最後回材料行買原廠的過程，給想自己換的車友參考。</summary>
-    
-    
-    
+    <author>
+      <name>Will 阿緯</name>
+    </author>
     <category term="DIY生活" scheme="https://www.whatwillsay.tw/categories/diylife/"/>
-    
-    
     <category term="MY150" scheme="https://www.whatwillsay.tw/tags/MY150/"/>
-    
     <category term="離合器線" scheme="https://www.whatwillsay.tw/tags/%E9%9B%A2%E5%90%88%E5%99%A8%E7%B7%9A/"/>
-    
     <category term="空濾" scheme="https://www.whatwillsay.tw/tags/%E7%A9%BA%E6%BF%BE/"/>
-    
     <category term="DIY" scheme="https://www.whatwillsay.tw/tags/DIY/"/>
-    
+    <id>https://www.whatwillsay.tw/diylife/2025/1108025061.html</id>
+    <link href="https://www.whatwillsay.tw/diylife/2025/1108025061.html"/>
+    <published>2025-02-20T15:49:20.000Z</published>
+    <summary>MY150 的離合器越拉越澀，拆下來才發現鋼索只剩一點點連著。記錄離合器線與空濾的更換步驟，還有我買錯狼傳的線、最後回材料行買原廠的過程，給想自己換的車友參考。</summary>
+    <title>MY150 離合器線與空濾 DIY 更換全攻略：省錢又安心！</title>
+    <updated>2025-02-20T15:49:20.000Z</updated>
   </entry>
-  
   <entry>
-    <title>小米無線行動電源6000值得買嗎？開箱告訴你答案！</title>
-    <link href="https://www.whatwillsay.tw/unboxing/2025/4073576291.html"/>
-    <id>https://www.whatwillsay.tw/unboxing/2025/4073576291.html</id>
-    <published>2025-01-19T08:48:59.000Z</published>
-    <updated>2025-01-19T08:48:59.000Z</updated>
-    
-    
-    <summary type="html">用了多年小米行動電源，終於等到支援 Qi2 的小米無線行動電源 6000。實測搭配 iPhone 的磁吸與支架模式，也發現平放充電容易過熱降速，立著充反而比較沒問題。</summary>
-    
-    
-    
+    <author>
+      <name>Will 阿緯</name>
+    </author>
     <category term="其他開箱" scheme="https://www.whatwillsay.tw/categories/unboxing/"/>
-    
-    
     <category term="小米" scheme="https://www.whatwillsay.tw/tags/%E5%B0%8F%E7%B1%B3/"/>
-    
     <category term="無線行動電源" scheme="https://www.whatwillsay.tw/tags/%E7%84%A1%E7%B7%9A%E8%A1%8C%E5%8B%95%E9%9B%BB%E6%BA%90/"/>
-    
     <category term="Qi2.0" scheme="https://www.whatwillsay.tw/tags/Qi2-0/"/>
-    
+    <id>https://www.whatwillsay.tw/unboxing/2025/4073576291.html</id>
+    <link href="https://www.whatwillsay.tw/unboxing/2025/4073576291.html"/>
+    <published>2025-01-19T08:48:59.000Z</published>
+    <summary>用了多年小米行動電源，終於等到支援 Qi2 的小米無線行動電源 6000。實測搭配 iPhone 的磁吸與支架模式，也發現平放充電容易過熱降速，立著充反而比較沒問題。</summary>
+    <title>小米無線行動電源6000值得買嗎？開箱告訴你答案！</title>
+    <updated>2025-01-19T08:48:59.000Z</updated>
   </entry>
-  
   <entry>
-    <title>MY150 喇叭維修DIY，喇叭只是提醒你不是發出戰鬥邀請</title>
-    <link href="https://www.whatwillsay.tw/diylife/2024/992337511.html"/>
-    <id>https://www.whatwillsay.tw/diylife/2024/992337511.html</id>
-    <published>2024-06-02T07:01:20.000Z</published>
-    <updated>2024-06-02T07:01:20.000Z</updated>
-    
-    
-    <summary type="html">MY150 的喇叭壞了好一陣子，直到在夜市被倒車的汽車逼得節節後退才決定修。記錄檢查順序：喇叭本體、開關接點到線路，最後抓到元凶是電線斷掉，再用防水快速接頭接回去。</summary>
-    
-    
-    
+    <author>
+      <name>Will 阿緯</name>
+    </author>
     <category term="DIY生活" scheme="https://www.whatwillsay.tw/categories/diylife/"/>
-    
-    
     <category term="MY150" scheme="https://www.whatwillsay.tw/tags/MY150/"/>
-    
     <category term="機車喇叭" scheme="https://www.whatwillsay.tw/tags/%E6%A9%9F%E8%BB%8A%E5%96%87%E5%8F%AD/"/>
-    
+    <id>https://www.whatwillsay.tw/diylife/2024/992337511.html</id>
+    <link href="https://www.whatwillsay.tw/diylife/2024/992337511.html"/>
+    <published>2024-06-02T07:01:20.000Z</published>
+    <summary>MY150 的喇叭壞了好一陣子，直到在夜市被倒車的汽車逼得節節後退才決定修。記錄檢查順序：喇叭本體、開關接點到線路，最後抓到元凶是電線斷掉，再用防水快速接頭接回去。</summary>
+    <title>MY150 喇叭維修DIY，喇叭只是提醒你不是發出戰鬥邀請</title>
+    <updated>2024-06-02T07:01:20.000Z</updated>
   </entry>
-  
   <entry>
-    <title>Redmi Buds 5 開箱體驗：是否能成為你的日常搭檔？</title>
-    <link href="https://www.whatwillsay.tw/unboxing/2024/3146747173.html"/>
-    <id>https://www.whatwillsay.tw/unboxing/2024/3146747173.html</id>
-    <published>2024-05-25T08:27:45.000Z</published>
-    <updated>2026-11-20T09:58:44.000Z</updated>
-    
-    
-    <summary type="html">想找一副便宜堪用的藍牙耳機在通勤時看影片，最後選了 Redmi Buds 5。以木耳的角度分享音質、46 dB 降噪、通話與續航，也老實說塑料感偏重、App 連線偶爾出槌這些缺點。</summary>
-    
-    
-    
+    <author>
+      <name>Will 阿緯</name>
+    </author>
     <category term="其他開箱" scheme="https://www.whatwillsay.tw/categories/unboxing/"/>
-    
-    
     <category term="小米" scheme="https://www.whatwillsay.tw/tags/%E5%B0%8F%E7%B1%B3/"/>
-    
     <category term="Redmi Buds 5" scheme="https://www.whatwillsay.tw/tags/Redmi-Buds-5/"/>
-    
     <category term="藍牙耳機" scheme="https://www.whatwillsay.tw/tags/%E8%97%8D%E7%89%99%E8%80%B3%E6%A9%9F/"/>
-    
+    <id>https://www.whatwillsay.tw/unboxing/2024/3146747173.html</id>
+    <link href="https://www.whatwillsay.tw/unboxing/2024/3146747173.html"/>
+    <published>2024-05-25T08:27:45.000Z</published>
+    <summary>想找一副便宜堪用的藍牙耳機在通勤時看影片，最後選了 Redmi Buds 5。以木耳的角度分享音質、46 dB 降噪、通話與續航，也老實說塑料感偏重、App 連線偶爾出槌這些缺點。</summary>
+    <title>Redmi Buds 5 開箱體驗：是否能成為你的日常搭檔？</title>
+    <updated>2026-11-20T09:58:44.000Z</updated>
   </entry>
-  
   <entry>
-    <title>RO逆滲透濾心更換不求人，輕鬆換安心喝</title>
-    <link href="https://www.whatwillsay.tw/diylife/2024/2375653926.html"/>
-    <id>https://www.whatwillsay.tw/diylife/2024/2375653926.html</id>
-    <published>2024-05-03T15:47:00.000Z</published>
-    <updated>2024-05-03T15:47:00.000Z</updated>
-    
-    
-    <summary type="html">回老家才發現 RO 逆滲透濾心早就過期，拆下來的 RO 膜甚至是民國百年的產物。記錄五道濾心的買法與六個更換步驟，包含進出水方向、止洩膠帶與換完後的漏水檢查。</summary>
-    
-    
-    
+    <author>
+      <name>Will 阿緯</name>
+    </author>
     <category term="DIY生活" scheme="https://www.whatwillsay.tw/categories/diylife/"/>
-    
-    
     <category term="RO濾心更換DIY" scheme="https://www.whatwillsay.tw/tags/RO%E6%BF%BE%E5%BF%83%E6%9B%B4%E6%8F%9BDIY/"/>
-    
+    <id>https://www.whatwillsay.tw/diylife/2024/2375653926.html</id>
+    <link href="https://www.whatwillsay.tw/diylife/2024/2375653926.html"/>
+    <published>2024-05-03T15:47:00.000Z</published>
+    <summary>回老家才發現 RO 逆滲透濾心早就過期，拆下來的 RO 膜甚至是民國百年的產物。記錄五道濾心的買法與六個更換步驟，包含進出水方向、止洩膠帶與換完後的漏水檢查。</summary>
+    <title>RO逆滲透濾心更換不求人，輕鬆換安心喝</title>
+    <updated>2024-05-03T15:47:00.000Z</updated>
   </entry>
-  
   <entry>
-    <title>小米體脂機S400開箱 同場加映Inbody 120比對</title>
-    <link href="https://www.whatwillsay.tw/unboxing/2024/1356633398.html"/>
-    <id>https://www.whatwillsay.tw/unboxing/2024/1356633398.html</id>
-    <published>2024-04-10T04:36:45.000Z</published>
-    <updated>2026-11-20T09:58:44.000Z</updated>
-    
-    
-    <summary type="html">體重一直降不下來，想知道是肌肉還是肥肉，就買了小米體脂機 S400。除了開箱與米家 App 設定，也拿公司的 InBody 120 做比對，看四電極量出來的數值差多少。</summary>
-    
-    
-    
+    <author>
+      <name>Will 阿緯</name>
+    </author>
     <category term="其他開箱" scheme="https://www.whatwillsay.tw/categories/unboxing/"/>
-    
-    
     <category term="小米" scheme="https://www.whatwillsay.tw/tags/%E5%B0%8F%E7%B1%B3/"/>
-    
     <category term="小米體脂計S400" scheme="https://www.whatwillsay.tw/tags/%E5%B0%8F%E7%B1%B3%E9%AB%94%E8%84%82%E8%A8%88S400/"/>
-    
+    <id>https://www.whatwillsay.tw/unboxing/2024/1356633398.html</id>
+    <link href="https://www.whatwillsay.tw/unboxing/2024/1356633398.html"/>
+    <published>2024-04-10T04:36:45.000Z</published>
+    <summary>體重一直降不下來，想知道是肌肉還是肥肉，就買了小米體脂機 S400。除了開箱與米家 App 設定，也拿公司的 InBody 120 做比對，看四電極量出來的數值差多少。</summary>
+    <title>小米體脂機S400開箱 同場加映Inbody 120比對</title>
+    <updated>2026-11-20T09:58:44.000Z</updated>
   </entry>
-  
   <entry>
-    <title>MY150機車電瓶DIY教學，零基礎也能學會</title>
-    <link href="https://www.whatwillsay.tw/diylife/2023/2539990738.html"/>
-    <id>https://www.whatwillsay.tw/diylife/2023/2539990738.html</id>
-    <published>2023-12-02T14:46:13.000Z</published>
-    <updated>2023-12-02T14:46:13.000Z</updated>
-    
-    
-    <summary type="html">MY150 放了一個多月沒騎，電瓶沒電只能推發。這次買 GS GTX7A-BS 原裝未入液的電瓶自己加電解液，記錄入液、量電壓到拆舊裝新的順序（先拆負極、先裝正極）。</summary>
-    
-    
-    
+    <author>
+      <name>Will 阿緯</name>
+    </author>
     <category term="DIY生活" scheme="https://www.whatwillsay.tw/categories/diylife/"/>
-    
-    
     <category term="MY150" scheme="https://www.whatwillsay.tw/tags/MY150/"/>
-    
     <category term="機車電瓶" scheme="https://www.whatwillsay.tw/tags/%E6%A9%9F%E8%BB%8A%E9%9B%BB%E7%93%B6/"/>
-    
+    <id>https://www.whatwillsay.tw/diylife/2023/2539990738.html</id>
+    <link href="https://www.whatwillsay.tw/diylife/2023/2539990738.html"/>
+    <published>2023-12-02T14:46:13.000Z</published>
+    <summary>MY150 放了一個多月沒騎，電瓶沒電只能推發。這次買 GS GTX7A-BS 原裝未入液的電瓶自己加電解液，記錄入液、量電壓到拆舊裝新的順序（先拆負極、先裝正極）。</summary>
+    <title>MY150機車電瓶DIY教學，零基礎也能學會</title>
+    <updated>2023-12-02T14:46:13.000Z</updated>
   </entry>
-  
   <entry>
-    <title>【TOSHIBA和日吸頂燈開箱安裝】三步驟DIY輕鬆搞定</title>
-    <link href="https://www.whatwillsay.tw/diylife/2023/267672838.html"/>
-    <id>https://www.whatwillsay.tw/diylife/2023/267672838.html</id>
-    <published>2023-11-10T08:00:40.000Z</published>
-    <updated>2026-11-20T09:58:44.000Z</updated>
-    
-    
-    <summary type="html">老家房間還在用 20 年前的 T8 燈具，趁雙 11 換成可調光調色的 TOSHIBA 和日吸頂燈。記錄三步驟安裝、火線與中性線怎麼分，還有扣具歪斜得靠海綿墊片補救的小插曲。</summary>
-    
-    
-    
+    <author>
+      <name>Will 阿緯</name>
+    </author>
     <category term="DIY生活" scheme="https://www.whatwillsay.tw/categories/diylife/"/>
-    
-    
     <category term="吸頂燈" scheme="https://www.whatwillsay.tw/tags/%E5%90%B8%E9%A0%82%E7%87%88/"/>
-    
     <category term="Toshiba" scheme="https://www.whatwillsay.tw/tags/Toshiba/"/>
-    
     <category term="和日" scheme="https://www.whatwillsay.tw/tags/%E5%92%8C%E6%97%A5/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>【1Zpresso Q air】輕便型手搖磨豆機開箱：攜帶方便、研磨均勻、價格實惠</title>
-    <link href="https://www.whatwillsay.tw/diylife/2023/55ab9900.html"/>
-    <id>https://www.whatwillsay.tw/diylife/2023/55ab9900.html</id>
-    <published>2023-11-03T08:01:46.000Z</published>
+    <id>https://www.whatwillsay.tw/diylife/2023/267672838.html</id>
+    <link href="https://www.whatwillsay.tw/diylife/2023/267672838.html"/>
+    <published>2023-11-10T08:00:40.000Z</published>
+    <summary>老家房間還在用 20 年前的 T8 燈具，趁雙 11 換成可調光調色的 TOSHIBA 和日吸頂燈。記錄三步驟安裝、火線與中性線怎麼分，還有扣具歪斜得靠海綿墊片補救的小插曲。</summary>
+    <title>【TOSHIBA和日吸頂燈開箱安裝】三步驟DIY輕鬆搞定</title>
     <updated>2026-11-20T09:58:44.000Z</updated>
-    
-    
-    <summary type="html">喝了一陣子濾掛後，想知道自己磨豆會不會更好喝，就入手 1Zpresso Q Air。記錄開箱、與 Q2s 的差異、實測約 370 g 的重量，以及磨完一包豆子後的手感與小缺點。</summary>
-    
-    
-    
+  </entry>
+  <entry>
+    <author>
+      <name>Will 阿緯</name>
+    </author>
     <category term="DIY生活" scheme="https://www.whatwillsay.tw/categories/diylife/"/>
-    
-    
     <category term="1Zpresso" scheme="https://www.whatwillsay.tw/tags/1Zpresso/"/>
-    
     <category term="1Zpresso Q Air" scheme="https://www.whatwillsay.tw/tags/1Zpresso-Q-Air/"/>
-    
     <category term="手搖磨豆機" scheme="https://www.whatwillsay.tw/tags/%E6%89%8B%E6%90%96%E7%A3%A8%E8%B1%86%E6%A9%9F/"/>
-    
     <category term="Hand coffee grinder" scheme="https://www.whatwillsay.tw/tags/Hand-coffee-grinder/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>2023 iPhone電池循環次數查詢教學</title>
-    <link href="https://www.whatwillsay.tw/diylife/2023/2d3eac8f.html"/>
-    <id>https://www.whatwillsay.tw/diylife/2023/2d3eac8f.html</id>
-    <published>2023-11-01T03:11:19.000Z</published>
-    <updated>2023-11-01T03:11:19.000Z</updated>
-    
-    
-    <summary type="html">iPhone 13 Pro 電池健康度卡在 84%，想查循環次數卻找不到教學說的 log 檔。記錄 iOS 17 的查法：找 Analytics 檔案再搜尋 CycleCount，不用裝來歷不明的捷徑。</summary>
-    
-    
-    
-    <category term="DIY生活" scheme="https://www.whatwillsay.tw/categories/diylife/"/>
-    
-    
-    <category term="iPhone" scheme="https://www.whatwillsay.tw/tags/iPhone/"/>
-    
-    <category term="電池循環次數" scheme="https://www.whatwillsay.tw/tags/%E9%9B%BB%E6%B1%A0%E5%BE%AA%E7%92%B0%E6%AC%A1%E6%95%B8/"/>
-    
-    <category term="電池健康度" scheme="https://www.whatwillsay.tw/tags/%E9%9B%BB%E6%B1%A0%E5%81%A5%E5%BA%B7%E5%BA%A6/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>【SOTO ST-340 開箱】輕量、火力強勁的露營爐具推薦</title>
-    <link href="https://www.whatwillsay.tw/outdoor/2023/b289b3c7.html"/>
-    <id>https://www.whatwillsay.tw/outdoor/2023/b289b3c7.html</id>
-    <published>2023-10-19T03:00:45.000Z</published>
+    <id>https://www.whatwillsay.tw/diylife/2023/55ab9900.html</id>
+    <link href="https://www.whatwillsay.tw/diylife/2023/55ab9900.html"/>
+    <published>2023-11-03T08:01:46.000Z</published>
+    <summary>喝了一陣子濾掛後，想知道自己磨豆會不會更好喝，就入手 1Zpresso Q Air。記錄開箱、與 Q2s 的差異、實測約 370 g 的重量，以及磨完一包豆子後的手感與小缺點。</summary>
+    <title>【1Zpresso Q air】輕便型手搖磨豆機開箱：攜帶方便、研磨均勻、價格實惠</title>
     <updated>2026-11-20T09:58:44.000Z</updated>
-    
-    
-    <summary type="html">在福岡 Yodobashi 逛到露營用品區，SOTO ST-340 就這樣進了行李箱。整理它和 ST-310 的差異、實測 357.6 g 的重量，以及 750 ml 的水煮到沸騰約 3 分 20 秒的測試。</summary>
-    
-    
-    
-    <category term="登山健行" scheme="https://www.whatwillsay.tw/categories/outdoor/"/>
-    
-    
-    <category term="SOTO" scheme="https://www.whatwillsay.tw/tags/SOTO/"/>
-    
-    <category term="ST-340" scheme="https://www.whatwillsay.tw/tags/ST-340/"/>
-    
-    <category term="蜘蛛爐" scheme="https://www.whatwillsay.tw/tags/%E8%9C%98%E8%9B%9B%E7%88%90/"/>
-    
-    <category term="露營" scheme="https://www.whatwillsay.tw/tags/%E9%9C%B2%E7%87%9F/"/>
-    
   </entry>
-  
+  <entry>
+    <author>
+      <name>Will 阿緯</name>
+    </author>
+    <category term="DIY生活" scheme="https://www.whatwillsay.tw/categories/diylife/"/>
+    <category term="iPhone" scheme="https://www.whatwillsay.tw/tags/iPhone/"/>
+    <category term="電池循環次數" scheme="https://www.whatwillsay.tw/tags/%E9%9B%BB%E6%B1%A0%E5%BE%AA%E7%92%B0%E6%AC%A1%E6%95%B8/"/>
+    <category term="電池健康度" scheme="https://www.whatwillsay.tw/tags/%E9%9B%BB%E6%B1%A0%E5%81%A5%E5%BA%B7%E5%BA%A6/"/>
+    <id>https://www.whatwillsay.tw/diylife/2023/2d3eac8f.html</id>
+    <link href="https://www.whatwillsay.tw/diylife/2023/2d3eac8f.html"/>
+    <published>2023-11-01T03:11:19.000Z</published>
+    <summary>iPhone 13 Pro 電池健康度卡在 84%，想查循環次數卻找不到教學說的 log 檔。記錄 iOS 17 的查法：找 Analytics 檔案再搜尋 CycleCount，不用裝來歷不明的捷徑。</summary>
+    <title>2023 iPhone電池循環次數查詢教學</title>
+    <updated>2023-11-01T03:11:19.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>Will 阿緯</name>
+    </author>
+    <category term="登山健行" scheme="https://www.whatwillsay.tw/categories/outdoor/"/>
+    <category term="SOTO" scheme="https://www.whatwillsay.tw/tags/SOTO/"/>
+    <category term="ST-340" scheme="https://www.whatwillsay.tw/tags/ST-340/"/>
+    <category term="蜘蛛爐" scheme="https://www.whatwillsay.tw/tags/%E8%9C%98%E8%9B%9B%E7%88%90/"/>
+    <category term="露營" scheme="https://www.whatwillsay.tw/tags/%E9%9C%B2%E7%87%9F/"/>
+    <id>https://www.whatwillsay.tw/outdoor/2023/b289b3c7.html</id>
+    <link href="https://www.whatwillsay.tw/outdoor/2023/b289b3c7.html"/>
+    <published>2023-10-19T03:00:45.000Z</published>
+    <summary>在福岡 Yodobashi 逛到露營用品區，SOTO ST-340 就這樣進了行李箱。整理它和 ST-310 的差異、實測 357.6 g 的重量，以及 750 ml 的水煮到沸騰約 3 分 20 秒的測試。</summary>
+    <title>【SOTO ST-340 開箱】輕量、火力強勁的露營爐具推薦</title>
+    <updated>2026-11-20T09:58:44.000Z</updated>
+  </entry>
 </feed>
