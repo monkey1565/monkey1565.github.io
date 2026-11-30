@@ -11,7 +11,23 @@
   <rights>All rights reserved 2026, Will 阿緯</rights>
   <subtitle>開箱、DIY、登山與攝影</subtitle>
   <title>阿緯碎碎唸</title>
-  <updated>2026-11-07T06:24:07.000Z</updated>
+  <updated>2026-11-30T13:15:00.000Z</updated>
+  <entry>
+    <author>
+      <name>Will 阿緯</name>
+    </author>
+    <category term="其他開箱" scheme="https://www.whatwillsay.tw/categories/unboxing/"/>
+    <category term="Pacsafe" scheme="https://www.whatwillsay.tw/tags/Pacsafe/"/>
+    <category term="防盜背包" scheme="https://www.whatwillsay.tw/tags/%E9%98%B2%E7%9B%9C%E8%83%8C%E5%8C%85/"/>
+    <category term="旅行裝備" scheme="https://www.whatwillsay.tw/tags/%E6%97%85%E8%A1%8C%E8%A3%9D%E5%82%99/"/>
+    <category term="德國旅行" scheme="https://www.whatwillsay.tw/tags/%E5%BE%B7%E5%9C%8B%E6%97%85%E8%A1%8C/"/>
+    <id>https://www.whatwillsay.tw/unboxing/2026/3010853734.html</id>
+    <link href="https://www.whatwillsay.tw/unboxing/2026/3010853734.html"/>
+    <published>2026-11-30T13:15:00.000Z</published>
+    <summary>在嘖嘖募資入手 Pacsafe 2026 新款 EXP 28L 防盜海龜背包，帶著它走完前四天參展、後五天德國與奧地利自由行。分享選擇 28L 的原因、防盜設計實際用起來的樣子、容量的極限，以及搭配月牙斜背包的分工方式。</summary>
+    <title>Pacsafe EXP 28L 防盜背包開箱：德國參展與奧地利自由行的新旅伴</title>
+    <updated>2026-11-30T13:15:00.000Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Will 阿緯</name>
@@ -31,8 +47,8 @@
       <name>Will 阿緯</name>
     </author>
     <category term="其他開箱" scheme="https://www.whatwillsay.tw/categories/unboxing/"/>
-    <category term="降噪耳機" scheme="https://www.whatwillsay.tw/tags/%E9%99%8D%E5%99%AA%E8%80%B3%E6%A9%9F/"/>
     <category term="SONY" scheme="https://www.whatwillsay.tw/tags/SONY/"/>
+    <category term="降噪耳機" scheme="https://www.whatwillsay.tw/tags/%E9%99%8D%E5%99%AA%E8%80%B3%E6%A9%9F/"/>
     <id>https://www.whatwillsay.tw/unboxing/2026/3619478264.html</id>
     <link href="https://www.whatwillsay.tw/unboxing/2026/3619478264.html"/>
     <published>2026-08-16T09:07:18.000Z</published>
@@ -60,8 +76,8 @@
       <name>Will 阿緯</name>
     </author>
     <category term="登山健行" scheme="https://www.whatwillsay.tw/categories/outdoor/"/>
-    <category term="MY150" scheme="https://www.whatwillsay.tw/tags/MY150/"/>
     <category term="1Zpresso Q Air" scheme="https://www.whatwillsay.tw/tags/1Zpresso-Q-Air/"/>
+    <category term="MY150" scheme="https://www.whatwillsay.tw/tags/MY150/"/>
     <category term="SOTO ST-340" scheme="https://www.whatwillsay.tw/tags/SOTO-ST-340/"/>
     <category term="露營" scheme="https://www.whatwillsay.tw/tags/%E9%9C%B2%E7%87%9F/"/>
     <id>https://www.whatwillsay.tw/outdoor/2026/2919111698.html</id>
@@ -189,8 +205,8 @@
       <name>Will 阿緯</name>
     </author>
     <category term="其他開箱" scheme="https://www.whatwillsay.tw/categories/unboxing/"/>
-    <category term="小米" scheme="https://www.whatwillsay.tw/tags/%E5%B0%8F%E7%B1%B3/"/>
     <category term="降噪耳機" scheme="https://www.whatwillsay.tw/tags/%E9%99%8D%E5%99%AA%E8%80%B3%E6%A9%9F/"/>
+    <category term="小米" scheme="https://www.whatwillsay.tw/tags/%E5%B0%8F%E7%B1%B3/"/>
     <id>https://www.whatwillsay.tw/unboxing/2024/3146747173.html</id>
     <link href="https://www.whatwillsay.tw/unboxing/2024/3146747173.html"/>
     <published>2024-05-25T08:27:45.000Z</published>
@@ -231,9 +247,9 @@
       <name>Will 阿緯</name>
     </author>
     <category term="DIY生活" scheme="https://www.whatwillsay.tw/categories/diylife/"/>
+    <category term="電池更換" scheme="https://www.whatwillsay.tw/tags/%E9%9B%BB%E6%B1%A0%E6%9B%B4%E6%8F%9B/"/>
     <category term="MY150" scheme="https://www.whatwillsay.tw/tags/MY150/"/>
     <category term="機車DIY" scheme="https://www.whatwillsay.tw/tags/%E6%A9%9F%E8%BB%8ADIY/"/>
-    <category term="電池更換" scheme="https://www.whatwillsay.tw/tags/%E9%9B%BB%E6%B1%A0%E6%9B%B4%E6%8F%9B/"/>
     <id>https://www.whatwillsay.tw/diylife/2023/2539990738.html</id>
     <link href="https://www.whatwillsay.tw/diylife/2023/2539990738.html"/>
     <published>2023-12-02T14:46:13.000Z</published>
@@ -283,19 +299,5 @@
     <summary>iPhone 13 Pro 電池健康度卡在 84%，想查循環次數卻找不到教學說的 log 檔。記錄 iOS 17 的查法：找 Analytics 檔案再搜尋 CycleCount，不用裝來歷不明的捷徑。</summary>
     <title>2023 iPhone電池循環次數查詢教學</title>
     <updated>2026-11-30T08:50:18.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Will 阿緯</name>
-    </author>
-    <category term="登山健行" scheme="https://www.whatwillsay.tw/categories/outdoor/"/>
-    <category term="SOTO ST-340" scheme="https://www.whatwillsay.tw/tags/SOTO-ST-340/"/>
-    <category term="露營" scheme="https://www.whatwillsay.tw/tags/%E9%9C%B2%E7%87%9F/"/>
-    <id>https://www.whatwillsay.tw/outdoor/2023/b289b3c7.html</id>
-    <link href="https://www.whatwillsay.tw/outdoor/2023/b289b3c7.html"/>
-    <published>2023-10-19T03:00:45.000Z</published>
-    <summary>在福岡 Yodobashi 逛到露營用品區，SOTO ST-340 就這樣進了行李箱。整理它和 ST-310 的差異、實測 357.6 g 的重量，以及 750 ml 的水煮到沸騰約 3 分 20 秒的測試。</summary>
-    <title>【SOTO ST-340 開箱】輕量、火力強勁的露營爐具推薦</title>
-    <updated>2026-11-20T09:58:44.000Z</updated>
   </entry>
 </feed>
