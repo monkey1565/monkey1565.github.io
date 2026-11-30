@@ -17,11 +17,8 @@
       <name>Will 阿緯</name>
     </author>
     <category term="DIY生活" scheme="https://www.whatwillsay.tw/categories/diylife/"/>
+    <category term="汽車DIY" scheme="https://www.whatwillsay.tw/tags/%E6%B1%BD%E8%BB%8ADIY/"/>
     <category term="WAXUP" scheme="https://www.whatwillsay.tw/tags/WAXUP/"/>
-    <category term="水垢去除" scheme="https://www.whatwillsay.tw/tags/%E6%B0%B4%E5%9E%A2%E5%8E%BB%E9%99%A4/"/>
-    <category term="Blitz 封體噴霧" scheme="https://www.whatwillsay.tw/tags/Blitz-%E5%B0%81%E9%AB%94%E5%99%B4%E9%9C%A7/"/>
-    <category term="Subaru Impreza" scheme="https://www.whatwillsay.tw/tags/Subaru-Impreza/"/>
-    <category term="汽車保養" scheme="https://www.whatwillsay.tw/tags/%E6%B1%BD%E8%BB%8A%E4%BF%9D%E9%A4%8A/"/>
     <id>https://www.whatwillsay.tw/diylife/2026/3827164509.html</id>
     <link href="https://www.whatwillsay.tw/diylife/2026/3827164509.html"/>
     <published>2026-11-07T06:24:07.000Z</published>
@@ -34,10 +31,8 @@
       <name>Will 阿緯</name>
     </author>
     <category term="其他開箱" scheme="https://www.whatwillsay.tw/categories/unboxing/"/>
-    <category term="SONY" scheme="https://www.whatwillsay.tw/tags/SONY/"/>
-    <category term="WH-1000XM6" scheme="https://www.whatwillsay.tw/tags/WH-1000XM6/"/>
-    <category term="WH-CH700N" scheme="https://www.whatwillsay.tw/tags/WH-CH700N/"/>
     <category term="降噪耳機" scheme="https://www.whatwillsay.tw/tags/%E9%99%8D%E5%99%AA%E8%80%B3%E6%A9%9F/"/>
+    <category term="SONY" scheme="https://www.whatwillsay.tw/tags/SONY/"/>
     <id>https://www.whatwillsay.tw/unboxing/2026/3619478264.html</id>
     <link href="https://www.whatwillsay.tw/unboxing/2026/3619478264.html"/>
     <published>2026-08-16T09:07:18.000Z</published>
@@ -50,11 +45,9 @@
       <name>Will 阿緯</name>
     </author>
     <category term="DIY生活" scheme="https://www.whatwillsay.tw/categories/diylife/"/>
-    <category term="CyberPower CP650HGa" scheme="https://www.whatwillsay.tw/tags/CyberPower-CP650HGa/"/>
-    <category term="UPS電池更換" scheme="https://www.whatwillsay.tw/tags/UPS%E9%9B%BB%E6%B1%A0%E6%9B%B4%E6%8F%9B/"/>
-    <category term="Synology DS923+" scheme="https://www.whatwillsay.tw/tags/Synology-DS923/"/>
-    <category term="NAS" scheme="https://www.whatwillsay.tw/tags/NAS/"/>
-    <category term="DIY維修" scheme="https://www.whatwillsay.tw/tags/DIY%E7%B6%AD%E4%BF%AE/"/>
+    <category term="UPS" scheme="https://www.whatwillsay.tw/tags/UPS/"/>
+    <category term="電池更換" scheme="https://www.whatwillsay.tw/tags/%E9%9B%BB%E6%B1%A0%E6%9B%B4%E6%8F%9B/"/>
+    <category term="居家DIY" scheme="https://www.whatwillsay.tw/tags/%E5%B1%85%E5%AE%B6DIY/"/>
     <id>https://www.whatwillsay.tw/diylife/2026/1209017257.html</id>
     <link href="https://www.whatwillsay.tw/diylife/2026/1209017257.html"/>
     <published>2026-08-05T02:06:33.000Z</published>
@@ -67,17 +60,10 @@
       <name>Will 阿緯</name>
     </author>
     <category term="登山健行" scheme="https://www.whatwillsay.tw/categories/outdoor/"/>
-    <category term="1Zpresso" scheme="https://www.whatwillsay.tw/tags/1Zpresso/"/>
-    <category term="手搖磨豆機" scheme="https://www.whatwillsay.tw/tags/%E6%89%8B%E6%90%96%E7%A3%A8%E8%B1%86%E6%A9%9F/"/>
     <category term="MY150" scheme="https://www.whatwillsay.tw/tags/MY150/"/>
-    <category term="SOTO" scheme="https://www.whatwillsay.tw/tags/SOTO/"/>
-    <category term="ST-340" scheme="https://www.whatwillsay.tw/tags/ST-340/"/>
-    <category term="蜘蛛爐" scheme="https://www.whatwillsay.tw/tags/%E8%9C%98%E8%9B%9B%E7%88%90/"/>
+    <category term="1Zpresso Q Air" scheme="https://www.whatwillsay.tw/tags/1Zpresso-Q-Air/"/>
+    <category term="SOTO ST-340" scheme="https://www.whatwillsay.tw/tags/SOTO-ST-340/"/>
     <category term="露營" scheme="https://www.whatwillsay.tw/tags/%E9%9C%B2%E7%87%9F/"/>
-    <category term="機車露營" scheme="https://www.whatwillsay.tw/tags/%E6%A9%9F%E8%BB%8A%E9%9C%B2%E7%87%9F/"/>
-    <category term="碧山露營場" scheme="https://www.whatwillsay.tw/tags/%E7%A2%A7%E5%B1%B1%E9%9C%B2%E7%87%9F%E5%A0%B4/"/>
-    <category term="單人露營" scheme="https://www.whatwillsay.tw/tags/%E5%96%AE%E4%BA%BA%E9%9C%B2%E7%87%9F/"/>
-    <category term="1Zpresso-Q-Air" scheme="https://www.whatwillsay.tw/tags/1Zpresso-Q-Air/"/>
     <id>https://www.whatwillsay.tw/outdoor/2026/2919111698.html</id>
     <link href="https://www.whatwillsay.tw/outdoor/2026/2919111698.html"/>
     <published>2026-04-09T02:09:42.000Z</published>
@@ -92,7 +78,6 @@
     <category term="DIY生活" scheme="https://www.whatwillsay.tw/categories/diylife/"/>
     <category term="MY150" scheme="https://www.whatwillsay.tw/tags/MY150/"/>
     <category term="機車DIY" scheme="https://www.whatwillsay.tw/tags/%E6%A9%9F%E8%BB%8ADIY/"/>
-    <category term="維修紀錄" scheme="https://www.whatwillsay.tw/tags/%E7%B6%AD%E4%BF%AE%E7%B4%80%E9%8C%84/"/>
     <id>https://www.whatwillsay.tw/diylife/2025/2955612346.html</id>
     <link href="https://www.whatwillsay.tw/diylife/2025/2955612346.html"/>
     <published>2025-11-28T02:50:32.000Z</published>
@@ -105,9 +90,8 @@
       <name>Will 阿緯</name>
     </author>
     <category term="其他開箱" scheme="https://www.whatwillsay.tw/categories/unboxing/"/>
-    <category term="小米手持掛燙機" scheme="https://www.whatwillsay.tw/tags/%E5%B0%8F%E7%B1%B3%E6%89%8B%E6%8C%81%E6%8E%9B%E7%87%99%E6%A9%9F/"/>
-    <category term="小米掛燙機評價" scheme="https://www.whatwillsay.tw/tags/%E5%B0%8F%E7%B1%B3%E6%8E%9B%E7%87%99%E6%A9%9F%E8%A9%95%E5%83%B9/"/>
-    <category term="掛燙機推薦" scheme="https://www.whatwillsay.tw/tags/%E6%8E%9B%E7%87%99%E6%A9%9F%E6%8E%A8%E8%96%A6/"/>
+    <category term="小米" scheme="https://www.whatwillsay.tw/tags/%E5%B0%8F%E7%B1%B3/"/>
+    <category term="掛燙機" scheme="https://www.whatwillsay.tw/tags/%E6%8E%9B%E7%87%99%E6%A9%9F/"/>
     <id>https://www.whatwillsay.tw/unboxing/2025/2511483928.html</id>
     <link href="https://www.whatwillsay.tw/unboxing/2025/2511483928.html"/>
     <published>2025-11-22T17:29:48.000Z</published>
@@ -121,7 +105,7 @@
     </author>
     <category term="其他開箱" scheme="https://www.whatwillsay.tw/categories/unboxing/"/>
     <category term="小米" scheme="https://www.whatwillsay.tw/tags/%E5%B0%8F%E7%B1%B3/"/>
-    <category term="小米電視盒子S3" scheme="https://www.whatwillsay.tw/tags/%E5%B0%8F%E7%B1%B3%E9%9B%BB%E8%A6%96%E7%9B%92%E5%AD%90S3/"/>
+    <category term="電視盒子" scheme="https://www.whatwillsay.tw/tags/%E9%9B%BB%E8%A6%96%E7%9B%92%E5%AD%90/"/>
     <id>https://www.whatwillsay.tw/unboxing/2025/2962299880.html</id>
     <link href="https://www.whatwillsay.tw/unboxing/2025/2962299880.html"/>
     <published>2025-10-24T15:52:20.000Z</published>
@@ -134,10 +118,8 @@
       <name>Will 阿緯</name>
     </author>
     <category term="DIY生活" scheme="https://www.whatwillsay.tw/categories/diylife/"/>
+    <category term="手作" scheme="https://www.whatwillsay.tw/tags/%E6%89%8B%E4%BD%9C/"/>
     <category term="自釀梅酒" scheme="https://www.whatwillsay.tw/tags/%E8%87%AA%E9%87%80%E6%A2%85%E9%85%92/"/>
-    <category term="梅酒" scheme="https://www.whatwillsay.tw/tags/%E6%A2%85%E9%85%92/"/>
-    <category term="梅酒比例" scheme="https://www.whatwillsay.tw/tags/%E6%A2%85%E9%85%92%E6%AF%94%E4%BE%8B/"/>
-    <category term="自釀梅酒基酒選擇" scheme="https://www.whatwillsay.tw/tags/%E8%87%AA%E9%87%80%E6%A2%85%E9%85%92%E5%9F%BA%E9%85%92%E9%81%B8%E6%93%87/"/>
     <id>https://www.whatwillsay.tw/diylife/2025/3364048234.html</id>
     <link href="https://www.whatwillsay.tw/diylife/2025/3364048234.html"/>
     <published>2025-04-09T16:23:55.000Z</published>
@@ -150,8 +132,9 @@
       <name>Will 阿緯</name>
     </author>
     <category term="DIY生活" scheme="https://www.whatwillsay.tw/categories/diylife/"/>
+    <category term="居家DIY" scheme="https://www.whatwillsay.tw/tags/%E5%B1%85%E5%AE%B6DIY/"/>
     <category term="吸頂燈" scheme="https://www.whatwillsay.tw/tags/%E5%90%B8%E9%A0%82%E7%87%88/"/>
-    <category term="sharp" scheme="https://www.whatwillsay.tw/tags/sharp/"/>
+    <category term="SHARP" scheme="https://www.whatwillsay.tw/tags/SHARP/"/>
     <id>https://www.whatwillsay.tw/diylife/2025/4136004490.html</id>
     <link href="https://www.whatwillsay.tw/diylife/2025/4136004490.html"/>
     <published>2025-03-14T16:37:42.000Z</published>
@@ -165,9 +148,7 @@
     </author>
     <category term="DIY生活" scheme="https://www.whatwillsay.tw/categories/diylife/"/>
     <category term="MY150" scheme="https://www.whatwillsay.tw/tags/MY150/"/>
-    <category term="離合器線" scheme="https://www.whatwillsay.tw/tags/%E9%9B%A2%E5%90%88%E5%99%A8%E7%B7%9A/"/>
-    <category term="空濾" scheme="https://www.whatwillsay.tw/tags/%E7%A9%BA%E6%BF%BE/"/>
-    <category term="DIY" scheme="https://www.whatwillsay.tw/tags/DIY/"/>
+    <category term="機車DIY" scheme="https://www.whatwillsay.tw/tags/%E6%A9%9F%E8%BB%8ADIY/"/>
     <id>https://www.whatwillsay.tw/diylife/2025/1108025061.html</id>
     <link href="https://www.whatwillsay.tw/diylife/2025/1108025061.html"/>
     <published>2025-02-20T15:49:20.000Z</published>
@@ -181,8 +162,7 @@
     </author>
     <category term="其他開箱" scheme="https://www.whatwillsay.tw/categories/unboxing/"/>
     <category term="小米" scheme="https://www.whatwillsay.tw/tags/%E5%B0%8F%E7%B1%B3/"/>
-    <category term="無線行動電源" scheme="https://www.whatwillsay.tw/tags/%E7%84%A1%E7%B7%9A%E8%A1%8C%E5%8B%95%E9%9B%BB%E6%BA%90/"/>
-    <category term="Qi2.0" scheme="https://www.whatwillsay.tw/tags/Qi2-0/"/>
+    <category term="行動電源" scheme="https://www.whatwillsay.tw/tags/%E8%A1%8C%E5%8B%95%E9%9B%BB%E6%BA%90/"/>
     <id>https://www.whatwillsay.tw/unboxing/2025/4073576291.html</id>
     <link href="https://www.whatwillsay.tw/unboxing/2025/4073576291.html"/>
     <published>2025-01-19T08:48:59.000Z</published>
@@ -196,7 +176,7 @@
     </author>
     <category term="DIY生活" scheme="https://www.whatwillsay.tw/categories/diylife/"/>
     <category term="MY150" scheme="https://www.whatwillsay.tw/tags/MY150/"/>
-    <category term="機車喇叭" scheme="https://www.whatwillsay.tw/tags/%E6%A9%9F%E8%BB%8A%E5%96%87%E5%8F%AD/"/>
+    <category term="機車DIY" scheme="https://www.whatwillsay.tw/tags/%E6%A9%9F%E8%BB%8ADIY/"/>
     <id>https://www.whatwillsay.tw/diylife/2024/992337511.html</id>
     <link href="https://www.whatwillsay.tw/diylife/2024/992337511.html"/>
     <published>2024-06-02T07:01:20.000Z</published>
@@ -210,8 +190,7 @@
     </author>
     <category term="其他開箱" scheme="https://www.whatwillsay.tw/categories/unboxing/"/>
     <category term="小米" scheme="https://www.whatwillsay.tw/tags/%E5%B0%8F%E7%B1%B3/"/>
-    <category term="Redmi Buds 5" scheme="https://www.whatwillsay.tw/tags/Redmi-Buds-5/"/>
-    <category term="藍牙耳機" scheme="https://www.whatwillsay.tw/tags/%E8%97%8D%E7%89%99%E8%80%B3%E6%A9%9F/"/>
+    <category term="降噪耳機" scheme="https://www.whatwillsay.tw/tags/%E9%99%8D%E5%99%AA%E8%80%B3%E6%A9%9F/"/>
     <id>https://www.whatwillsay.tw/unboxing/2024/3146747173.html</id>
     <link href="https://www.whatwillsay.tw/unboxing/2024/3146747173.html"/>
     <published>2024-05-25T08:27:45.000Z</published>
@@ -224,7 +203,8 @@
       <name>Will 阿緯</name>
     </author>
     <category term="DIY生活" scheme="https://www.whatwillsay.tw/categories/diylife/"/>
-    <category term="RO濾心更換DIY" scheme="https://www.whatwillsay.tw/tags/RO%E6%BF%BE%E5%BF%83%E6%9B%B4%E6%8F%9BDIY/"/>
+    <category term="居家DIY" scheme="https://www.whatwillsay.tw/tags/%E5%B1%85%E5%AE%B6DIY/"/>
+    <category term="RO濾心" scheme="https://www.whatwillsay.tw/tags/RO%E6%BF%BE%E5%BF%83/"/>
     <id>https://www.whatwillsay.tw/diylife/2024/2375653926.html</id>
     <link href="https://www.whatwillsay.tw/diylife/2024/2375653926.html"/>
     <published>2024-05-03T15:47:00.000Z</published>
@@ -238,7 +218,7 @@
     </author>
     <category term="其他開箱" scheme="https://www.whatwillsay.tw/categories/unboxing/"/>
     <category term="小米" scheme="https://www.whatwillsay.tw/tags/%E5%B0%8F%E7%B1%B3/"/>
-    <category term="小米體脂計S400" scheme="https://www.whatwillsay.tw/tags/%E5%B0%8F%E7%B1%B3%E9%AB%94%E8%84%82%E8%A8%88S400/"/>
+    <category term="體脂計" scheme="https://www.whatwillsay.tw/tags/%E9%AB%94%E8%84%82%E8%A8%88/"/>
     <id>https://www.whatwillsay.tw/unboxing/2024/1356633398.html</id>
     <link href="https://www.whatwillsay.tw/unboxing/2024/1356633398.html"/>
     <published>2024-04-10T04:36:45.000Z</published>
@@ -252,7 +232,8 @@
     </author>
     <category term="DIY生活" scheme="https://www.whatwillsay.tw/categories/diylife/"/>
     <category term="MY150" scheme="https://www.whatwillsay.tw/tags/MY150/"/>
-    <category term="機車電瓶" scheme="https://www.whatwillsay.tw/tags/%E6%A9%9F%E8%BB%8A%E9%9B%BB%E7%93%B6/"/>
+    <category term="機車DIY" scheme="https://www.whatwillsay.tw/tags/%E6%A9%9F%E8%BB%8ADIY/"/>
+    <category term="電池更換" scheme="https://www.whatwillsay.tw/tags/%E9%9B%BB%E6%B1%A0%E6%9B%B4%E6%8F%9B/"/>
     <id>https://www.whatwillsay.tw/diylife/2023/2539990738.html</id>
     <link href="https://www.whatwillsay.tw/diylife/2023/2539990738.html"/>
     <published>2023-12-02T14:46:13.000Z</published>
@@ -265,9 +246,9 @@
       <name>Will 阿緯</name>
     </author>
     <category term="DIY生活" scheme="https://www.whatwillsay.tw/categories/diylife/"/>
+    <category term="居家DIY" scheme="https://www.whatwillsay.tw/tags/%E5%B1%85%E5%AE%B6DIY/"/>
     <category term="吸頂燈" scheme="https://www.whatwillsay.tw/tags/%E5%90%B8%E9%A0%82%E7%87%88/"/>
-    <category term="Toshiba" scheme="https://www.whatwillsay.tw/tags/Toshiba/"/>
-    <category term="和日" scheme="https://www.whatwillsay.tw/tags/%E5%92%8C%E6%97%A5/"/>
+    <category term="TOSHIBA" scheme="https://www.whatwillsay.tw/tags/TOSHIBA/"/>
     <id>https://www.whatwillsay.tw/diylife/2023/267672838.html</id>
     <link href="https://www.whatwillsay.tw/diylife/2023/267672838.html"/>
     <published>2023-11-10T08:00:40.000Z</published>
@@ -280,10 +261,8 @@
       <name>Will 阿緯</name>
     </author>
     <category term="DIY生活" scheme="https://www.whatwillsay.tw/categories/diylife/"/>
-    <category term="1Zpresso" scheme="https://www.whatwillsay.tw/tags/1Zpresso/"/>
     <category term="1Zpresso Q Air" scheme="https://www.whatwillsay.tw/tags/1Zpresso-Q-Air/"/>
     <category term="手搖磨豆機" scheme="https://www.whatwillsay.tw/tags/%E6%89%8B%E6%90%96%E7%A3%A8%E8%B1%86%E6%A9%9F/"/>
-    <category term="Hand coffee grinder" scheme="https://www.whatwillsay.tw/tags/Hand-coffee-grinder/"/>
     <id>https://www.whatwillsay.tw/diylife/2023/55ab9900.html</id>
     <link href="https://www.whatwillsay.tw/diylife/2023/55ab9900.html"/>
     <published>2023-11-03T08:01:46.000Z</published>
@@ -297,7 +276,6 @@
     </author>
     <category term="DIY生活" scheme="https://www.whatwillsay.tw/categories/diylife/"/>
     <category term="iPhone" scheme="https://www.whatwillsay.tw/tags/iPhone/"/>
-    <category term="電池循環次數" scheme="https://www.whatwillsay.tw/tags/%E9%9B%BB%E6%B1%A0%E5%BE%AA%E7%92%B0%E6%AC%A1%E6%95%B8/"/>
     <category term="電池健康度" scheme="https://www.whatwillsay.tw/tags/%E9%9B%BB%E6%B1%A0%E5%81%A5%E5%BA%B7%E5%BA%A6/"/>
     <id>https://www.whatwillsay.tw/diylife/2023/2d3eac8f.html</id>
     <link href="https://www.whatwillsay.tw/diylife/2023/2d3eac8f.html"/>
@@ -311,9 +289,7 @@
       <name>Will 阿緯</name>
     </author>
     <category term="登山健行" scheme="https://www.whatwillsay.tw/categories/outdoor/"/>
-    <category term="SOTO" scheme="https://www.whatwillsay.tw/tags/SOTO/"/>
-    <category term="ST-340" scheme="https://www.whatwillsay.tw/tags/ST-340/"/>
-    <category term="蜘蛛爐" scheme="https://www.whatwillsay.tw/tags/%E8%9C%98%E8%9B%9B%E7%88%90/"/>
+    <category term="SOTO ST-340" scheme="https://www.whatwillsay.tw/tags/SOTO-ST-340/"/>
     <category term="露營" scheme="https://www.whatwillsay.tw/tags/%E9%9C%B2%E7%87%9F/"/>
     <id>https://www.whatwillsay.tw/outdoor/2023/b289b3c7.html</id>
     <link href="https://www.whatwillsay.tw/outdoor/2023/b289b3c7.html"/>
