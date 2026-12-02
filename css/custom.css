@@ -44,3 +44,10 @@
 #article-container img {
   height: auto;
 }
+
+/* Phone-sized page-header background, set per page by scripts/performance-assets.js. */
+@media (max-width: 600px) {
+  #page-header[style*="--header-bg-mobile"] {
+    background-image: var(--header-bg-mobile) !important;
+  }
+}
