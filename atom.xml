@@ -11,7 +11,23 @@
   <rights>All rights reserved 2026, Will 阿緯</rights>
   <subtitle>開箱、DIY、登山與攝影</subtitle>
   <title>阿緯碎碎唸</title>
-  <updated>2026-11-30T13:15:00.000Z</updated>
+  <updated>2026-12-06T03:30:00.000Z</updated>
+  <entry>
+    <author>
+      <name>Will 阿緯</name>
+    </author>
+    <category term="其他開箱" scheme="https://www.whatwillsay.tw/categories/unboxing/"/>
+    <category term="旅行裝備" scheme="https://www.whatwillsay.tw/tags/%E6%97%85%E8%A1%8C%E8%A3%9D%E5%82%99/"/>
+    <category term="德國旅行" scheme="https://www.whatwillsay.tw/tags/%E5%BE%B7%E5%9C%8B%E6%97%85%E8%A1%8C/"/>
+    <category term="Insta360" scheme="https://www.whatwillsay.tw/tags/Insta360/"/>
+    <category term="全景相機" scheme="https://www.whatwillsay.tw/tags/%E5%85%A8%E6%99%AF%E7%9B%B8%E6%A9%9F/"/>
+    <id>https://www.whatwillsay.tw/unboxing/2026/1384169100.html</id>
+    <link href="https://www.whatwillsay.tw/unboxing/2026/1384169100.html"/>
+    <published>2026-12-06T03:30:00.000Z</published>
+    <summary>Insta360 X5 開箱與半年使用心得：為了德國出差加自由行入手，拍回 70 多 GB 素材。分享好市多退差價、AI 剪輯被親友嫌、雲端影片難導出，以及半年後韌體新增 AI 導演、X6 推出後還值不值得買的真實心得。</summary>
+    <title>Insta360 X5 開箱與半年使用心得：為了德國自由行入手，拍攝很快樂但後製很痛苦</title>
+    <updated>2026-12-06T03:30:00.000Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Will 阿緯</name>
@@ -285,19 +301,5 @@
     <summary>從濾掛轉手沖入手 1Zpresso Q Air 輕量手搖磨豆機。整理開箱、與 Q2s 差異、實測約 370 g 重量，以及手沖刻度調整方式（每圈 30 格）與實際使用優缺點。</summary>
     <title>【1Zpresso Q air】輕便型手搖磨豆機開箱：攜帶方便、研磨均勻、價格實惠</title>
     <updated>2026-12-06T01:50:00.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>Will 阿緯</name>
-    </author>
-    <category term="DIY生活" scheme="https://www.whatwillsay.tw/categories/diylife/"/>
-    <category term="iPhone" scheme="https://www.whatwillsay.tw/tags/iPhone/"/>
-    <category term="電池健康度" scheme="https://www.whatwillsay.tw/tags/%E9%9B%BB%E6%B1%A0%E5%81%A5%E5%BA%B7%E5%BA%A6/"/>
-    <id>https://www.whatwillsay.tw/diylife/2023/2d3eac8f.html</id>
-    <link href="https://www.whatwillsay.tw/diylife/2023/2d3eac8f.html"/>
-    <published>2023-11-01T03:11:19.000Z</published>
-    <summary>iPhone 13／14 等舊機型想查電池循環次數卻找不到 log 檔？記錄免裝不明捷徑的查法：開啟分析資料後搜尋 Analytics- 檔案與 last_value_CycleCount，並對照 Apple 客服診斷結果。</summary>
-    <title>iPhone 電池循環次數查詢教學：免裝捷徑，用系統分析檔直接看</title>
-    <updated>2026-12-06T01:55:00.000Z</updated>
   </entry>
 </feed>
