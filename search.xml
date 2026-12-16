@@ -340,6 +340,9 @@
 <p><img width="848" height="515" src="/diylife/2026/1209017257/DSM_abnormal_shutdown_before_replacement.webp" alt="Synology DS923+ 在 CP650HGa 舊電池失效時留下的異常關機紀錄" title="Synology DS923+ 異常關機事件紀錄"></p>
 <center>舊電池無法接手短暫斷電，DSM 留下 DS923+ 異常關機紀錄</center>
 
+<h2 id="先說結論"><a href="#先說結論" class="headerlink" title="先說結論"></a>先說結論</h2><p>遇到跳電幾秒 NAS 就直接關機，先檢查兩件事：<strong>Synology DS923+ 有沒有插在標示「電池備援」的那 4 個插座</strong>，以及 UPS 電池是不是已經老化。確認插座沒插錯、市電充飽後拔插頭還是撐不住，多半就是該換電池了。</p>
+<p>我這台 CP650HGa-TW 原廠配的是 <strong>LEOCH CPS 5.5-12（12 V／5.5 Ah）</strong>，這次換上尺寸和 F2 端子都能對應的 <strong>CSB HR 1224W F2</strong>，單獨接市電充電 8 小時後，實測拔掉市電 DS923+ 沒有斷電，也能依 DSM 安全模式設定正常自動關機。下單前建議先拆開自己的電池室蓋板確認尺寸、端子與正負極位置；另外官方將這台標示為非使用者可自行更換電池的機型，拆機有保固與觸電風險，沒把握建議交給專業人員處理。</p>
+<p><mark style="font-size:18px; font-weight: bold;"><a href="/go/cp650hga-battery-shopee">CSB HR 1224W F2 UPS 替換電池蝦皮參考連結</a></mark></p>
 <h2 id="CyberPower-CP650HGa-基本規格"><a href="#CyberPower-CP650HGa-基本規格" class="headerlink" title="CyberPower CP650HGa 基本規格"></a>CyberPower CP650HGa 基本規格</h2><p>CP650HGa 是一台 650 VA／375 W 的離線式 UPS，總共有 8 個插座，其中 4 個具備電池備援與突波保護，另外 4 個只有突波保護。官方標示半載供電時間約 9 分鐘、滿載約 2 分鐘，新電池一般充飽約需 8 小時。</p>
 <table>
 <thead>
@@ -463,7 +466,7 @@
 <li>密閉式鉛酸電池類型</li>
 </ul>
 <p>不要只看到「12 V UPS 電池」就直接下單。如果尺寸放不進機殼、端子不合或正負極位置相反，即使電壓相同也不一定能直接使用。</p>
-<p><mark style="font-size:18px; font-weight: bold;"><a href="https://s.shopee.tw/gP1t8qgmn?share_channel_code=6">CSB HR 1224W F2 UPS 替換電池蝦皮參考連結</a></mark></p>
+<p><mark style="font-size:18px; font-weight: bold;"><a href="/go/cp650hga-battery-shopee">CSB HR 1224W F2 UPS 替換電池蝦皮參考連結</a></mark></p>
 <p>下單前仍要先確認自己的 CP650HGa 內部電池型號、尺寸、端子與正負極位置，不要只依照賣場標題判斷是否相容。</p>
 <h2 id="準備工具"><a href="#準備工具" class="headerlink" title="準備工具"></a>準備工具</h2><p>更換電池需要的工具不多：</p>
 <ol>
@@ -614,6 +617,7 @@
 <ul>
 <li>DIY 有一定風險，請衡量自身能力再行嘗試。若對拆機或電池接線沒有信心，建議尋求專業人員協助。</li>
 </ul>
+<p><mark style="font-size:18px; font-weight: bold;"><a href="/go/cp650hga-battery-shopee">CSB HR 1224W F2 UPS 替換電池蝦皮參考連結</a></mark></p>
 <h2 id="CyberPower-CP650HGa-電池更換常見問題"><a href="#CyberPower-CP650HGa-電池更換常見問題" class="headerlink" title="CyberPower CP650HGa 電池更換常見問題"></a>CyberPower CP650HGa 電池更換常見問題</h2><h3 id="為什麼只跳電幾秒，Synology-DS923-還是直接關機？"><a href="#為什麼只跳電幾秒，Synology-DS923-還是直接關機？" class="headerlink" title="為什麼只跳電幾秒，Synology DS923+ 還是直接關機？"></a>為什麼只跳電幾秒，Synology DS923+ 還是直接關機？</h3><p>先確認 DS923+ 是否接在 CP650HGa 的電池備援插座，而不是僅提供突波保護的插座。如果插座正確，充電後仍然無法在斷電時接手，可能是電池老化或 UPS 本體故障。</p>
 <h3 id="CP650HGa-的所有插座都有電池備援嗎？"><a href="#CP650HGa-的所有插座都有電池備援嗎？" class="headerlink" title="CP650HGa 的所有插座都有電池備援嗎？"></a>CP650HGa 的所有插座都有電池備援嗎？</h3><p>沒有。CP650HGa 雖然有 8 個插座，但其中 4 個提供電池備援與突波保護，另外 4 個只有突波保護。DS923+ 必須接在具備電池備援的插座。</p>
 <h3 id="CyberPower-CP650HGa-可以自己換電池嗎？"><a href="#CyberPower-CP650HGa-可以自己換電池嗎？" class="headerlink" title="CyberPower CP650HGa 可以自己換電池嗎？"></a>CyberPower CP650HGa 可以自己換電池嗎？</h3><p>CyberPower 官方規格將 CP650HGa 標示為非使用者可自行更換電池的機型。自行拆機可能影響保固，也有觸電與短路風險；沒有相關經驗時，建議交由專業人員處理。</p>
