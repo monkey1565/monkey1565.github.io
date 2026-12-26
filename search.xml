@@ -2401,7 +2401,7 @@
 
 <h2 id="小結"><a href="#小結" class="headerlink" title="小結"></a>小結</h2><p>根據apple官網資訊正常電池的設計是在正常情況下運作時，經 500 次完整充電循環後的蓄電量可維持達原有容量的 80%。But大家都知道那個電池健康度常常不會變化，所以看電池循環次數會是比較合理的方法，不過官方要出保固依然是以電池健康度是否有小於80%為主。</p>
 <p>看著我卡住不動的電池健康度，以及快到期的apple care+，真不知道該拿這個756次循環的電池如何是好。</p>
-<p>2024&#x2F;05 更新<br>過了半年電池健康度終於掉到80%循環次數近千次，但日常使用一天要兩充了，搜尋了一下換電池優惠，發現<a href="https://www.istore.com.tw/event/2024_repairsales">istore</a> 到6&#x2F;29前有換電池優惠且還有名額，便手刀預約更換了，預約後直接至南西店授權維修中心更換，大約1個小時內即可完成，有需要更換電池的朋友可以把握機會。</p>
+<p>2024&#x2F;05 更新<br>過了半年電池健康度終於掉到80%循環次數近千次，但日常使用一天要兩充了，搜尋了一下換電池優惠，發現iStore到6&#x2F;29前有換電池優惠且還有名額，便手刀預約更換了，預約後直接至南西店授權維修中心更換，大約1個小時內即可完成。（這檔優惠是2024年的活動，現在已經結束，想換電池的朋友可以再查一下目前的優惠。）</p>
 <h2 id="iPhone-電池循環次數常見問題"><a href="#iPhone-電池循環次數常見問題" class="headerlink" title="iPhone 電池循環次數常見問題"></a>iPhone 電池循環次數常見問題</h2><h3 id="網路教學說要找-log-開頭的檔案，但我找不到？"><a href="#網路教學說要找-log-開頭的檔案，但我找不到？" class="headerlink" title="網路教學說要找 log 開頭的檔案，但我找不到？"></a>網路教學說要找 log 開頭的檔案，但我找不到？</h3><p>我也找不到。命名已經改過了，改搜尋 <code>Analytics-</code> 就會看到類似 <code>Analytics-2023-10-31-080005.ips.ca</code> 的檔案，選日期最新的那一個。</p>
 <h3 id="開啟「分享-iPhone-分析」後要等多久才有檔案？"><a href="#開啟「分享-iPhone-分析」後要等多久才有檔案？" class="headerlink" title="開啟「分享 iPhone 分析」後要等多久才有檔案？"></a>開啟「分享 iPhone 分析」後要等多久才有檔案？</h3><p>我的經驗是第二天早上八點會產生檔案，所以剛開啟時清單裡沒有是正常的。</p>
 <h3 id="一定要裝捷徑才能看循環次數嗎？"><a href="#一定要裝捷徑才能看循環次數嗎？" class="headerlink" title="一定要裝捷徑才能看循環次數嗎？"></a>一定要裝捷徑才能看循環次數嗎？</h3><p>不用。我是把檔案分享到雲端硬碟，用電腦下載後以記事本開啟，再搜尋 <code>last_value_CycleCount</code>。</p>
@@ -3655,7 +3655,7 @@
 <h2 id="植物燈光譜"><a href="#植物燈光譜" class="headerlink" title="植物燈光譜"></a>植物燈光譜</h2><p>剛上台北時為了租屋處種植的多肉植物光線不良，因此便在蝦皮隨便買了兩種便宜的植物燈，一種是夾式的，另一種則是燈條形式。雖然種沒多久就不知道是因為水土不服或是被小昆蟲攻擊而死去了，因此也不知道這些燈到底有沒有作用XD</p>
 <p>根據網路上查到的資料，一般來說這種紅藍植物燈的紅光大約坐落在 640 nm上下，而藍光則是在 450 nm，當然價格高一點的專業燈具可以提供更深藍和超紅的光譜以滿足植物生長需求，且可以達到植物上色的效果。</p>
 <p>為了得到光譜波長值，必須提供已知波長光源的光譜進行校正，一般多使用氖燈、日光燈或是太陽光，我先使用日光燈譜進行校正，再對兩者的光譜進行分析。</p>
-<p>繪製及校正光譜的方式則是使用以下網站：<a href="https://pysatools.space/plot-profile/">https://pysatools.space/plot-profile/</a></p>
+<p>繪製及校正光譜的方式則是使用以下網站：<a href="https://pysatools.space/plot-profile/">https://pysatools.space/plot-profile/</a>（2026&#x2F;12 更新：這個網站目前連不上，不確定會不會恢復。）</p>
 <h3 id="一號選手-夾式植物燈"><a href="#一號選手-夾式植物燈" class="headerlink" title="一號選手-夾式植物燈"></a>一號選手-夾式植物燈</h3><p><img width="576" height="768" src="/diylife/2023/c6ab4d33/Fig6.webp" alt="夾式植物燈" title="夾式植物燈"></p>
 <center>夾式植物燈</center>
 從光譜的波長來看，可以看到藍光提供的波長在 450 nm左右，還算不錯。而紅光則是落於 570 nm上下，比較偏向橘光的部分，稍嫌不足。
@@ -3702,7 +3702,7 @@
 <p>或許使用儀器的方式可能存在量測誤差，但使用過兩種不同光源進行校正，基本上的結果並沒有改變太多，所以我想還是有一定的參考價值。</p>
 <p>期望之後可以使用光譜儀做更多有趣的實驗！</p>
 <h2 id="SciView-手機光譜儀常見問題"><a href="#SciView-手機光譜儀常見問題" class="headerlink" title="SciView 手機光譜儀常見問題"></a>SciView 手機光譜儀常見問題</h2><h3 id="為什麼要先拍日光燈？"><a href="#為什麼要先拍日光燈？" class="headerlink" title="為什麼要先拍日光燈？"></a>為什麼要先拍日光燈？</h3><p>要得到光譜的波長值，必須先拍一個已知波長光源的光譜來校正，一般多使用氖燈、日光燈或太陽光。我是先用日光燈的光譜校正，再分析兩款植物燈。</p>
-<h3 id="拍下來的光譜要用什麼分析？"><a href="#拍下來的光譜要用什麼分析？" class="headerlink" title="拍下來的光譜要用什麼分析？"></a>拍下來的光譜要用什麼分析？</h3><p>我是用 <a href="https://pysatools.space/plot-profile/">pysatools 的 plot-profile</a> 網站來繪製和校正光譜。</p>
+<h3 id="拍下來的光譜要用什麼分析？"><a href="#拍下來的光譜要用什麼分析？" class="headerlink" title="拍下來的光譜要用什麼分析？"></a>拍下來的光譜要用什麼分析？</h3><p>我是用 <a href="https://pysatools.space/plot-profile/">pysatools 的 plot-profile</a> 網站來繪製和校正光譜，不過 2026 年 12 月確認時網站連不上。</p>
 <h3 id="只有手機光譜儀本體可以用嗎？"><a href="#只有手機光譜儀本體可以用嗎？" class="headerlink" title="只有手機光譜儀本體可以用嗎？"></a>只有手機光譜儀本體可以用嗎？</h3><p>可以。一般有本體就能觀測光譜，搭配夾式定位模組就能用手機鏡頭把光譜照片拍下來。光纖模組則是能更精準地量到待測物，避免干擾。</p>
 <h3 id="分光光度模組要自己組裝嗎？"><a href="#分光光度模組要自己組裝嗎？" class="headerlink" title="分光光度模組要自己組裝嗎？"></a>分光光度模組要自己組裝嗎？</h3><p>要，需要自己簡單組裝一下，可以參考文中附的 YouTube 組裝教學。</p>
 <h3 id="便宜的紅藍植物燈有用嗎？"><a href="#便宜的紅藍植物燈有用嗎？" class="headerlink" title="便宜的紅藍植物燈有用嗎？"></a>便宜的紅藍植物燈有用嗎？</h3><p>以我這兩款來說，藍光都有到 450 nm 左右，但紅光偏橘光，跟網路資料說的 640 nm 有段差距。我的多肉種沒多久就掛了，所以也不知道這些燈到底有沒有作用 XD</p>
@@ -3710,7 +3710,7 @@
 <li><a href="/diylife/2023/46a435ae.html">行動顯微鏡開箱 科學Maker社團工具</a></li>
 </ul>
 
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"為什麼要先拍日光燈？","acceptedAnswer":{"@type":"Answer","text":"要得到光譜的波長值，必須先拍一個已知波長光源的光譜來校正，一般多使用氖燈、日光燈或太陽光。我是先用日光燈的光譜校正，再分析兩款植物燈。"}},{"@type":"Question","name":"拍下來的光譜要用什麼分析？","acceptedAnswer":{"@type":"Answer","text":"我是用 pysatools 的 plot-profile 網站來繪製和校正光譜。"}},{"@type":"Question","name":"只有手機光譜儀本體可以用嗎？","acceptedAnswer":{"@type":"Answer","text":"可以。一般有本體就能觀測光譜，搭配夾式定位模組就能用手機鏡頭把光譜照片拍下來。光纖模組則是能更精準地量到待測物，避免干擾。"}},{"@type":"Question","name":"分光光度模組要自己組裝嗎？","acceptedAnswer":{"@type":"Answer","text":"要，需要自己簡單組裝一下，可以參考文中附的 YouTube 組裝教學。"}},{"@type":"Question","name":"便宜的紅藍植物燈有用嗎？","acceptedAnswer":{"@type":"Answer","text":"以我這兩款來說，藍光都有到 450 nm 左右，但紅光偏橘光，跟網路資料說的 640 nm 有段差距。我的多肉種沒多久就掛了，所以也不知道這些燈到底有沒有作用 XD"}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"為什麼要先拍日光燈？","acceptedAnswer":{"@type":"Answer","text":"要得到光譜的波長值，必須先拍一個已知波長光源的光譜來校正，一般多使用氖燈、日光燈或太陽光。我是先用日光燈的光譜校正，再分析兩款植物燈。"}},{"@type":"Question","name":"拍下來的光譜要用什麼分析？","acceptedAnswer":{"@type":"Answer","text":"我是用 pysatools 的 plot-profile 網站來繪製和校正光譜，不過 2026 年 12 月確認時網站連不上。"}},{"@type":"Question","name":"只有手機光譜儀本體可以用嗎？","acceptedAnswer":{"@type":"Answer","text":"可以。一般有本體就能觀測光譜，搭配夾式定位模組就能用手機鏡頭把光譜照片拍下來。光纖模組則是能更精準地量到待測物，避免干擾。"}},{"@type":"Question","name":"分光光度模組要自己組裝嗎？","acceptedAnswer":{"@type":"Answer","text":"要，需要自己簡單組裝一下，可以參考文中附的 YouTube 組裝教學。"}},{"@type":"Question","name":"便宜的紅藍植物燈有用嗎？","acceptedAnswer":{"@type":"Answer","text":"以我這兩款來說，藍光都有到 450 nm 左右，但紅光偏橘光，跟網路資料說的 640 nm 有段差距。我的多肉種沒多久就掛了，所以也不知道這些燈到底有沒有作用 XD"}}]}</script>
 ]]></content>
       <categories>
         <category>DIY生活</category>
